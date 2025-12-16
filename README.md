@@ -1,46 +1,62 @@
-# Standup Champion Arena
+# 🎪 Cup Shuffle - Who Runs Standup?
 
-A fantasy-themed autobattler game to decide who runs the standup meeting!
+A fun shell game to randomly pick who leads the standup meeting! Perfect for remote teams on video calls.
 
 ## How It Works
 
-1. Enter the names of your team members (one per line)
-2. Click "Begin Battle" to start a 30-second epic showdown
-3. Each person becomes a random fantasy hero class (Warrior, Mage, Rogue, Paladin, Ranger, or Necromancer)
-4. Heroes automatically fight each other in the arena
-5. The last hero standing (or the one with the most HP when time runs out) wins
-6. The winner runs the standup next week!
+1. **Enter names** - Add your team members (one per line, no limit!)
+2. **Watch the setup** - Names appear under cups, then get covered
+3. **Shuffle!** - Cups rapidly swap positions
+4. **Pick a cup** - Numbers appear above each cup for easy calling on video calls
+5. **Reveal** - All cups lift to show who was chosen!
 
-## Running the Game
+## Features
+
+- 🎯 **Numbered cups** - Easy for remote teams to call out "Pick number 3!"
+- 📱 **Responsive** - Works on any screen size
+- 🎨 **Carnival theme** - Fun purple/pink/yellow aesthetic
+- ♾️ **Unlimited players** - Cups automatically resize to fit everyone
+
+## Running Locally
 
 ```bash
 # Install dependencies
 npm install
 
-# Start the development server
+# Start development server
 npm run dev
 
 # Build for production
 npm run build
 ```
 
-## Hero Classes
+## Deploying to GitHub Pages
 
-| Class | HP | Attack | Speed | Cooldown |
-|-------|-----|--------|-------|----------|
-| ⚔️ Warrior | 120 | 15 | Slow | 1.2s |
-| 🔮 Mage | 80 | 22 | Slow | 1.5s |
-| 🗡️ Rogue | 90 | 18 | Fast | 0.8s |
-| 🛡️ Paladin | 140 | 12 | Slow | 1.4s |
-| 🏹 Ranger | 85 | 20 | Fast | 1.0s |
-| 💀 Necromancer | 75 | 25 | Slow | 1.6s |
+1. Update `base` in `vite.config.ts` to match your repo name:
+   ```ts
+   base: '/your-repo-name/',
+   ```
+
+2. Push to GitHub and enable Pages:
+   - Go to **Settings** → **Pages**
+   - Source: **GitHub Actions**
+
+3. The included workflow (`.github/workflows/deploy.yml`) auto-deploys on push to `main`
 
 ## Tech Stack
 
 - TypeScript
 - Vite
-- HTML Canvas for rendering
-- No external game frameworks
+- HTML Canvas for animations
+- Zero dependencies beyond Vite
 
-Enjoy the battle! ⚔️
+## Customizing
 
+Adjust timing in `src/constants.ts`:
+- `SWAP_DURATION` - Speed of each cup swap (ms)
+- `MIN_SHUFFLE_SWAPS` / `MAX_SHUFFLE_SWAPS` - Number of swaps
+- `COVER_DURATION` - How long cups take to lower
+
+---
+
+Good luck picking the standup lead! 🏆
