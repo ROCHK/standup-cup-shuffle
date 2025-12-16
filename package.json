@@ -1,7 +1,7 @@
 {
-  "name": "standup-autobattler",
+  "name": "standup-cup-shuffle",
   "version": "1.0.0",
-  "description": "Fantasy autobattler game to decide who runs standup",
+  "description": "A fun cup shuffle game to pick who runs standup",
   "type": "module",
   "scripts": {
     "dev": "vite",
